@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Holy Purpose Alert
+## Notes: Big on-screen popup (plus a louder sound and a screen-edge flash) whenever Searing Light procs and you gain the Holy Purpose buff.
+## Author: Holy Purpose Alert
+## Version: 1.1.0
+## IconTexture: Interface\Icons\Spell_Holy_SearingLightPriest
+## SavedVariables: HolyPurposeAlertDB
+Core.lua
